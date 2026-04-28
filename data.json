@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Python Programming",
+    "content": "Python is a popular programming language used for web development, data science, and artificial intelligence."
+  },
+  {
+    "title": "Java Development",
+    "content": "Java is widely used for building enterprise applications and backend systems."
+  },
+  {
+    "title": "Machine Learning",
+    "content": "Machine learning is a subset of artificial intelligence that allows systems to learn from data."
+  },
+  {
+    "title": "Deep Learning",
+    "content": "Deep learning uses neural networks with many layers to analyze complex patterns in data."
+  },
+  {
+    "title": "Artificial Intelligence",
+    "content": "Artificial intelligence enables machines to mimic human intelligence and decision making."
+  },
+  {
+    "title": "Web Development",
+    "content": "Web development involves building websites and web applications using technologies like HTML, CSS, and JavaScript."
+  },
+  {
+    "title": "Data Science",
+    "content": "Data science involves analyzing data to extract insights using statistics and machine learning."
+  },
+  {
+    "title": "Cloud Computing",
+    "content": "Cloud computing provides on-demand computing services over the internet."
+  },
+  {
+    "title": "Cyber Security",
+    "content": "Cyber security protects systems and data from digital attacks and unauthorized access."
+  },
+  {
+    "title": "Database Systems",
+    "content": "Database systems are used to store, manage, and retrieve structured data efficiently."
+  }
+]
